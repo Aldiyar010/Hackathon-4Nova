@@ -1,0 +1,66 @@
+/* Цвета, шрифты и особенности трёх эпох */
+
+.era-us {
+  --paper: #e8dcc2;
+  --panel: #f5ecd9;
+  --ink: #30261e;
+  --accent: #74452c;
+  --muted: #655a4e;
+  --pale: #eadebf;
+  --line: #bdb095;
+  --sans: 'Times New Roman', serif;
+  --serif: 'Times New Roman', serif;
+  background-image: repeating-linear-gradient(
+    102deg,
+    transparent 0 6px,
+    #85755008 6px 7px
+  );
+}
+
+.era-post {
+  --paper: #e4d7b9;
+  --panel: #f2e9d6;
+  --ink: #262626;
+  --accent: #8b3029;
+  --muted: #605b51;
+  --line: #b6a98a;
+  --pale: #e8ddc7;
+  --sans: 'Golos Text Variable', Arial, sans-serif;
+  --serif: var(--sans);
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent 0 19px,
+    #887a5820 19px 20px
+  );
+}
+
+.era-now {
+  --paper: #0b1220;
+  --panel: #172235;
+  --ink: #e6edf4;
+  --accent: #22d3ee;
+  --muted: #a0b4c7;
+  --line: #304056;
+  --pale: #202f44;
+  --sans: 'Raleway Variable', Arial, sans-serif;
+  --serif: var(--sans);
+  --on: #08151d;
+  background-image: radial-gradient(
+    ellipse at top right,
+    #153142 0,
+    transparent 55%
+  );
+}
+
+.era-now .primary,
+.era-now .seal {
+  color: #091b22;
+}
+
+.era-us button {
+  border-radius: 0;
+}
+
+.era-post button {
+  border-radius: 0;
+}

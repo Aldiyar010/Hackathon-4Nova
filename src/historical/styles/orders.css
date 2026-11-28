@@ -1,0 +1,6 @@
+/* Форма заявки и обоснование сделки */
+
+.reason {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+}

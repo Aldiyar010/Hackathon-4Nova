@@ -1,0 +1,290 @@
+/* Общие компоненты, формы и состояния */
+
+.brand {
+  border: 0;
+  background: none !important;
+  color: var(--ink);
+  padding: 0;
+  font-family: var(--serif);
+  font-size: 24px;
+  letter-spacing: -1.1px;
+  gap: 10px;
+}
+
+.brand b {
+  font-weight: 700;
+}
+
+.seal {
+  background: var(--accent);
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 34px;
+  border-radius: 3px;
+  color: #fff4d9;
+}
+
+.manual {
+  font-size: 12px;
+  background: transparent;
+  border-color: #bdb6a8;
+  padding: 9px 13px;
+}
+
+.overline {
+  color: var(--accent);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 630;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.overline i {
+  height: 1px;
+  width: 27px;
+  background: var(--accent);
+}
+
+.photo-fallback {
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(135deg, #c0b7a4 0 1px, #d2c9b9 1px 7px);
+  display: grid;
+  place-items: center;
+  color: #766959;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 36px 0 0;
+  padding: 18px 0;
+  color: var(--muted);
+  font-size: 11px;
+  border-top: 1px solid var(--line);
+}
+
+footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.h-modal {
+  width: min(532px, 94vw);
+  max-height: 89dvh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 18px 90px #15120f55;
+  font: 14px var(--sans);
+}
+
+.h-modal::backdrop {
+  background: #191b19a6;
+}
+
+.h-modal.wide {
+  width: min(760px, 94vw);
+}
+
+.modal-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 17px;
+  background: var(--panel);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.icon-btn {
+  border: 0;
+  background: transparent;
+  padding: 6px;
+}
+
+.modal-inside {
+  padding: 23px;
+}
+
+.modal-inside h2 {
+  font-size: 31px;
+  line-height: 1.15;
+  letter-spacing: -1.1px;
+  margin: 8px 0 13px;
+}
+
+.modal-inside h3 {
+  font-size: 22px;
+  margin: 15px 0 7px;
+}
+
+.modal-inside p {
+  margin: 10px 0;
+}
+
+.callout,
+.feedback,
+.warning,
+blockquote,
+.status-note {
+  padding: 11px 14px;
+  background: var(--pale);
+  border-left: 3px solid var(--accent);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 13px 0;
+}
+
+.callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.warning {
+  background: #f2dfc8;
+  color: #542f1e;
+}
+
+details {
+  border-top: 1px solid var(--line);
+  padding: 11px 0;
+}
+
+summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 570;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  font-size: 12px;
+  font-weight: 580;
+}
+
+label small {
+  font-weight: 400;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.sources a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  font-size: 12px;
+  margin: 7px 0;
+}
+
+.sources {
+  margin-top: 15px;
+}
+
+.save-alert {
+  padding: 12px;
+  background: #f5dfb4;
+  color: #57381b;
+}
+
+.split-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.split-row {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+  margin: 10px 0;
+}
+
+.empty {
+  font-size: 12px;
+}
+
+.empty {
+  padding: 10px 0;
+}
+
+.link-btn {
+  color: var(--accent);
+  background: transparent;
+}
+
+.link-btn {
+  border: 0;
+  padding: 9px 0 0;
+}
+
+dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+dd {
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 740px) {
+  .brand {
+    font-size: 20px;
+  }
+
+  .seal {
+    width: 29px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 570px) {
+  .overline {
+    letter-spacing: 1.5px;
+    font-size: 9px;
+  }
+
+  .modal-inside {
+    padding: 17px;
+  }
+
+  .game footer {
+    flex-wrap: wrap;
+  }
+}

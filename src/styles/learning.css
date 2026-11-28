@@ -1,0 +1,45 @@
+/* Учебные материалы и тесты */
+
+.lesson-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 14px 0;
+}
+
+.correct {
+  background: #e5f0e3;
+  border-color: #80a98a;
+  color: #234c32;
+}
+
+.quiz {
+  margin: 13px 0;
+}
+
+.quiz h3 {
+  margin: 15px 0;
+}
+
+.answer {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  margin: 4px 0;
+}
+
+.answer:disabled {
+  opacity: 1;
+}
+
+.answer span {
+  font-weight: 500;
+}
+
+.answer.chosen {
+  background: #fbefeb;
+}
+
+.quiz .notice {
+  margin: 12px 0;
+}

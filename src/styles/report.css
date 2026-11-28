@@ -1,0 +1,109 @@
+/* Итоговый отчёт и история оценок */
+
+.history-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #e9edee;
+  padding: 8px 0;
+  font-size: 12px;
+}
+
+.report-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: #1c3440;
+  color: white;
+  padding: 25px;
+  margin: 0 0 17px;
+}
+
+.report-banner h2 {
+  font-size: 38px;
+}
+
+.report-banner h2 span {
+  font-size: 16px;
+  color: #c1d4c6;
+}
+
+.report-banner p,
+.report-banner small {
+  color: #c9dfd3;
+}
+
+.report-banner > svg {
+  color: #bde09b;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.score {
+  border-bottom: 1px solid var(--line);
+  padding: 11px 0;
+}
+
+.score summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.score p {
+  margin: 8px 0;
+}
+
+.observations {
+  padding-left: 22px;
+  color: #51616b;
+  line-height: 1.6;
+}
+
+.observations li {
+  margin: 5px 0;
+}
+
+.history-line {
+  justify-content: flex-start;
+}
+
+.history-line span {
+  margin-left: auto;
+}
+
+.score + small {
+  display: block;
+  margin-top: 12px;
+}
+
+@media (max-width: 920px) {
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .report-banner p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .report-grid {
+    gap: 8px;
+  }
+
+  .history-line {
+    flex-wrap: wrap;
+  }
+
+  .history-line span {
+    margin: 0;
+  }
+}

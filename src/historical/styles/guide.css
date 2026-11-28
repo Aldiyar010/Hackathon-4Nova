@@ -1,0 +1,53 @@
+/* Обучение и правила */
+
+.rules ol {
+  padding-left: 22px;
+}
+
+.rules li {
+  padding: 5px 0 5px 4px;
+  line-height: 1.5;
+}
+
+.rules h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pill-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pill-row .on,
+.option-list .on {
+  background: var(--accent);
+  color: var(--on, #fff);
+}
+
+.pill-row button {
+  font-size: 11px;
+  padding: 6px 9px;
+}
+
+.option-list {
+  display: grid;
+  gap: 5px;
+  margin: 9px 0;
+}
+
+.option-list button {
+  text-align: left;
+  justify-content: space-between;
+}
+
+.mini-rules {
+  margin: 12px 0;
+}
+
+.mini-rules p {
+  font-size: 13px;
+}

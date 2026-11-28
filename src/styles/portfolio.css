@@ -1,0 +1,10 @@
+/* Страница портфеля */
+
+main > .allocation {
+  margin-bottom: 16px;
+}
+
+main > .allocation .alloc-body {
+  justify-content: flex-start;
+  gap: 35px;
+}

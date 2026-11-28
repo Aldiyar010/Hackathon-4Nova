@@ -1,0 +1,105 @@
+/* Версия для печати */
+
+@media print {
+  .lesson-links button {
+    display: inline-flex !important;
+    border: 0;
+    padding: 0 12px 0 0;
+  }
+
+  .lesson-links button svg {
+    display: none;
+  }
+
+  body,
+  :root {
+    background: white;
+    color: black;
+    font-size: 11px;
+  }
+
+  .sidebar,
+  .topbar,
+  .skip,
+  .toast,
+  button,
+  .demo-note,
+  .scrim,
+  .card-head select,
+  footer {
+    display: none !important;
+  }
+
+  .workspace {
+    margin: 0;
+  }
+
+  main {
+    max-width: none;
+    padding: 0;
+  }
+
+  .card,
+  .report-banner {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .report-grid,
+  .chart-grid {
+    display: block;
+  }
+
+  .report-banner,
+  .report-banner p,
+  .report-banner small,
+  .report-banner h2 span {
+    background: white;
+    color: black;
+  }
+
+  .report-banner {
+    border: 1px solid #bbb;
+  }
+
+  .chart-card,
+  .section {
+    margin: 8px 0;
+  }
+
+  .score {
+    break-inside: avoid;
+  }
+
+  .score::details-content {
+    display: contents;
+    content-visibility: visible;
+  }
+
+  .wide-dialog[open] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  body:has(.wide-dialog[open]) .workspace {
+    display: none;
+  }
+
+  .dialog-head {
+    position: static;
+  }
+
+  .donut,
+  .progress-track,
+  .plot,
+  .legend-line {
+    print-color-adjust: exact;
+  }
+}

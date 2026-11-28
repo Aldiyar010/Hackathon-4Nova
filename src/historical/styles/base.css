@@ -1,0 +1,120 @@
+/* Шрифты, цвета, типографика и базовые элементы */
+
+:root {
+  --paper: #f8f5ed;
+  --panel: #fcfaf4;
+  --ink: #272821;
+  --muted: #67675c;
+  --accent: #82362e;
+  --line: #d7d1c3;
+  --pale: #ede8db;
+  --serif: 'PT Serif', Georgia, serif;
+  --sans: 'Golos Text Variable', 'Segoe UI', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font: 14px var(--sans);
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--panel);
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 530;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+
+button:hover {
+  background: var(--pale);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #5680a2;
+  outline-offset: 3px;
+}
+
+svg {
+  flex-shrink: 0;
+  stroke-width: 1.65;
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  font-weight: 565;
+}
+
+button.primary:hover {
+  filter: brightness(1.12);
+}
+
+.full {
+  width: 100%;
+  margin-top: 16px;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+p {
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+small {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}

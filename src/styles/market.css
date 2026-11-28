@@ -1,0 +1,129 @@
+/* Каталог компаний и карточка акции */
+
+.profile-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+.search input {
+  border: 0;
+  min-width: 160px;
+}
+
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.company {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.company p {
+  font-size: 13px;
+  flex: 1;
+}
+
+.company strong {
+  font-size: 19px;
+}
+
+.company button {
+  margin-top: 7px;
+}
+
+.profile-name {
+  justify-content: flex-start;
+}
+
+.profile-name .chip {
+  margin-left: auto;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin: 12px 0;
+}
+
+.mini-grid > div {
+  background: #f3f5f6;
+  border-radius: 7px;
+  padding: 10px;
+}
+
+.mini-grid b {
+  display: block;
+  margin-top: 2px;
+}
+
+.tabs,
+.form-pair {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.form-pair > label {
+  flex: 1;
+  min-width: 0;
+}
+
+.tabs button {
+  flex: 1;
+}
+
+.tabs .selected {
+  background: #e5f0e3;
+  border-color: #80a98a;
+  color: #234c32;
+}
+
+.note {
+  font-size: 12px;
+  color: #607480;
+  margin: 10px 0 18px;
+}
+
+@media (max-width: 1180px) {
+  .company-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .company-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .company-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company {
+    padding: 15px;
+  }
+
+  .mini-grid small {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,56 @@
+/* Версия для печати */
+
+@media print {
+  .game-head,
+  .hero-actions,
+  footer,
+  button,
+  .save-alert {
+    display: none !important;
+  }
+
+  .game,
+  .report,
+  .panel {
+    color: #181818 !important;
+    background: #fff !important;
+    --muted: #444;
+    --ink: #181818;
+    --accent: #333;
+    --line: #aaa;
+  }
+
+  .desk-body {
+    width: 100%;
+    padding: 0;
+  }
+
+  .report .panel,
+  .skill {
+    break-inside: avoid;
+  }
+
+  .skill::details-content {
+    display: contents;
+    content-visibility: visible;
+  }
+
+  .report {
+    font-size: 11px;
+  }
+
+  .impacts details::details-content {
+    display: contents;
+    content-visibility: visible;
+  }
+
+  .report .impacts,
+  .report .skill {
+    break-inside: auto;
+  }
+
+  .price-step,
+  .point-row {
+    break-inside: avoid;
+  }
+}

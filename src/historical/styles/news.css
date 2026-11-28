@@ -1,0 +1,64 @@
+/* Новости и карточки событий */
+
+.bulletins button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bulletins button {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  text-align: left;
+  background: transparent;
+  padding: 12px 2px;
+}
+
+.bulletins b,
+.bulletins small {
+  display: block;
+}
+
+.bulletins small {
+  font-size: 10px;
+}
+
+.bulletins b {
+  font-size: 14px;
+  font-family: var(--serif);
+  margin-top: 3px;
+}
+
+.event-story .event-art {
+  margin: 0 0 15px;
+  border: 1px solid var(--line);
+}
+
+.era-now .event-story {
+  animation: arrive 0.2s ease-out;
+}
+
+.era-post .event-story {
+  animation: arrive 0.28s steps(4);
+}
+
+.era-us .event-story {
+  animation: ink-in 0.3s ease-out;
+}
+
+@keyframes arrive {
+  from {
+    transform: translateY(6px);
+    opacity: 0.4;
+  }
+}
+
+@keyframes ink-in {
+  from {
+    filter: contrast(0.45);
+    opacity: 0.4;
+  }
+}

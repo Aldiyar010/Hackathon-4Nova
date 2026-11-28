@@ -1,0 +1,146 @@
+/* Итоговый отчёт и разбор действий */
+
+.report ol {
+  padding-left: 22px;
+}
+
+.report li {
+  padding: 5px 0 5px 4px;
+  line-height: 1.5;
+}
+
+.report h1 {
+  font-size: clamp(32px, 4vw, 58px);
+  letter-spacing: -1.8px;
+  line-height: 1.1;
+  margin: 7px 0;
+}
+
+.skill summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.report {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.report > section {
+  margin-top: 22px;
+}
+
+.report h2 {
+  font-size: 27px;
+}
+
+.report h3 {
+  font-size: 22px;
+  margin: 6px 0;
+}
+
+.report > p {
+  max-width: 760px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 9px;
+}
+
+.summary-grid b {
+  display: block;
+  font-size: 23px;
+}
+
+.skill summary {
+  font-weight: 500;
+}
+
+.skill {
+  margin-top: 7px;
+}
+
+.skill summary b {
+  color: var(--accent);
+}
+
+.key-decision {
+  margin: 10px 0;
+}
+
+.key-decision p {
+  margin: 5px 0;
+}
+
+.math-line {
+  background: var(--pale);
+  border-left: 3px solid var(--accent);
+  padding: 12px 14px;
+  margin: 12px 0;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.impact-day {
+  margin: 18px 0;
+}
+
+.impact-row > summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.impact-row > summary b,
+.impact-row > summary small {
+  display: block;
+}
+
+.impact-row > summary strong {
+  white-space: nowrap;
+  color: var(--accent);
+}
+
+.impact-row > p,
+.price-step > p,
+.point-row p {
+  margin: 6px 0;
+}
+
+.price-step,
+.point-row {
+  border-left: 2px solid var(--line);
+  padding-left: 12px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.impacts summary:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 740px) {
+  .summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 570px) {
+  .summary-grid .panel {
+    padding: 10px;
+  }
+
+  .summary-grid b {
+    font-size: 19px;
+  }
+
+  .report h1 {
+    font-size: 32px;
+  }
+}

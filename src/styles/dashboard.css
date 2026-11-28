@@ -1,0 +1,254 @@
+/* Главная панель и сводка */
+
+.hero-label,
+.hero-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  background: #72a964;
+  border-radius: 50%;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #172a3a;
+  border: 1px solid #162536;
+  border-radius: 13px;
+  color: #fff;
+  min-height: 169px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.hero-content {
+  padding: 20px 26px;
+  z-index: 1;
+}
+
+.hero-label {
+  display: inline-flex;
+  padding: 4px 9px;
+  border: 1px solid #52665d;
+  border-radius: 99px;
+  background: #263e3e;
+  color: #d5e9cf;
+  font-size: 10.5px;
+  font-weight: 560;
+  line-height: 1;
+}
+
+.live-dot {
+  background: #b3e78b;
+  width: 6px;
+  height: 6px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  letter-spacing: -1px;
+  margin: 7px 0 5px;
+  color: white;
+}
+
+.hero-progress {
+  color: #c5ced4;
+  font-size: 12px;
+}
+
+.hero-progress b {
+  color: #fff;
+}
+
+.ticks {
+  display: flex;
+  gap: 3px;
+  margin-left: 6px;
+}
+
+.ticks i {
+  width: 6px;
+  height: 8px;
+  background: #425361;
+  border-radius: 2px;
+}
+
+.ticks .on {
+  background: #adcf88;
+}
+
+.hero button {
+  margin-top: 13px;
+  background: #c1e79b;
+  color: #1c3527;
+  border-color: #c1e79b;
+  font-size: 12px;
+  min-height: 32px;
+  padding: 6px 12px;
+}
+
+.hero button:hover {
+  background: #d5efb8;
+}
+
+.hero-art {
+  position: absolute;
+  right: 1.5%;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 112%;
+  width: 44%;
+  z-index: 0;
+}
+
+.chart-grid,
+.bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 17px;
+}
+
+.bottom-grid .section {
+  margin-bottom: 0;
+}
+
+.recent-row,
+.event-row {
+  border: 0;
+  border-top: 1px solid #e9edef;
+  background: transparent;
+  border-radius: 0;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+.bottom-grid .card-head {
+  margin-bottom: 10px;
+}
+
+.day-tile {
+  width: 38px;
+  height: 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #f1f3f5;
+  color: #405268;
+}
+
+.day-tile small {
+  font-size: 8px;
+  letter-spacing: 0.9px;
+}
+
+.day-tile b {
+  font-size: 15px;
+}
+
+.event-row > svg {
+  color: #8a969e;
+}
+
+@media (min-width: 1550px) {
+  .hero {
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .chart-grid,
+  .bottom-grid {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr);
+  }
+
+  .hero-art {
+    width: 43%;
+  }
+}
+
+@media (max-width: 920px) {
+  .chart-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-grid .chart-card {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-content {
+    padding: 17px;
+  }
+
+  .hero-art {
+    right: -8%;
+    width: 50%;
+    opacity: 0.86;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero-progress {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .ticks {
+    gap: 2px;
+  }
+
+  .ticks i {
+    width: 4px;
+  }
+
+  .hero {
+    min-height: 155px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-art {
+    width: 48%;
+    right: -9%;
+    height: 90%;
+  }
+
+  .hero-progress .ticks {
+    display: none;
+  }
+
+  .hero-content {
+    padding: 16px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .recent-row {
+    gap: 6px;
+  }
+
+  .recent-row .company-mark {
+    width: 30px;
+    height: 30px;
+  }
+}

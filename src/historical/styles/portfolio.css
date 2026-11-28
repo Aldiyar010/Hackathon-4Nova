@@ -1,0 +1,32 @@
+/* Портфель и открытые позиции */
+
+.portfolio-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.portfolio-line {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  text-align: left;
+  background: transparent;
+  padding: 12px 2px;
+}
+
+.portfolio-line small {
+  display: block;
+}
+
+.big-value {
+  font-size: clamp(23px, 2.1vw, 37px);
+  letter-spacing: -1px;
+  font-weight: 650;
+}
+
+.delta {
+  font-size: 12px;
+}
