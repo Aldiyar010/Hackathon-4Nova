@@ -28,8 +28,6 @@
 @import './styles/orders.css';
 /* Итоговый отчёт и разбор действий */
 @import './styles/report.css';
-/* Облик эпох на основе макета Untitled.fig */
-@import './styles/era-adaptation.css';
 /* Настройки доступности */
 @import './styles/accessibility.css';
 /* Версия для печати */
