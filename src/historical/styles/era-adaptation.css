@@ -1,0 +1,245 @@
+/* Визуальная система из Untitled.fig, адаптированная к игровым эпохам. */
+.game.era-us {
+  --paper: #111210;
+  --panel: #171916;
+  --ink: #f0f0eb;
+  --muted: #b5b7ad;
+  --accent: #ff633e;
+  --on: #161610;
+  --line: #41423b;
+  --pale: #292c26;
+  --sans: 'Golos Text Variable', Arial, sans-serif;
+  --serif: 'PT Serif', Georgia, serif;
+  background: #111210;
+}
+
+.game.era-post {
+  --paper: #171b14;
+  --panel: #20271b;
+  --ink: #e7efd4;
+  --muted: #b7c1a8;
+  --accent: #ddf064;
+  --on: #202510;
+  --line: #59654b;
+  --pale: #303b26;
+  --sans: 'Courier New', monospace;
+  --serif: 'Courier New', monospace;
+  background: repeating-linear-gradient(0deg, #ffffff04 0 1px, transparent 1px 4px), #171b14;
+}
+
+.game.era-now {
+  --paper: #07121b;
+  --panel: #10222d;
+  --ink: #e9f4f5;
+  --muted: #b2c6ce;
+  --accent: #6be0f2;
+  --on: #07171b;
+  --line: #375460;
+  --pale: #1a3540;
+  --sans: 'Raleway Variable', Arial, sans-serif;
+  --serif: 'Raleway Variable', Arial, sans-serif;
+  background: radial-gradient(circle at 72% 8%, #153641 0, transparent 35rem), #07121b;
+}
+
+.game.era-us .game-head,
+.game.era-post .game-head,
+.game.era-now .game-head {
+  min-height: 78px;
+  background: #111610;
+  border-bottom: 1px solid var(--line);
+}
+
+.game.era-post .game-head {
+  background: #131a10;
+}
+
+.game.era-now .game-head {
+  background: #081822;
+}
+
+.game .brand {
+  letter-spacing: -0.035em;
+}
+
+.game .seal {
+  background: var(--accent);
+  color: var(--on);
+  border-radius: 0;
+}
+
+.game .overline,
+.game .chart-note {
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.game .desk-title h1 {
+  font: 700 clamp(38px, 5.2vw, 78px)/1 var(--sans);
+  letter-spacing: -0.065em;
+  text-transform: uppercase;
+}
+
+.game.era-us .desk-title h1,
+.game.era-us .report h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+}
+
+.game.era-post .desk-title h1 {
+  letter-spacing: -0.075em;
+}
+
+.game .desk-nav {
+  border-bottom: 1px solid var(--line);
+  border-top: 0;
+  padding: 0;
+}
+
+.game .desk-nav button {
+  padding: 13px 16px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  color: var(--muted);
+}
+
+.game .desk-nav .on,
+.game.era-now .desk-nav .on {
+  color: var(--accent);
+  background: transparent;
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+.game .panel,
+.game.era-now .panel,
+.game.era-us .panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.game .panel h2,
+.game .report h2 {
+  font-size: clamp(20px, 2vw, 28px);
+  letter-spacing: -0.045em;
+}
+
+.game .company-profile > h2 {
+  font-size: clamp(30px, 3vw, 48px);
+  letter-spacing: -0.05em;
+}
+
+.game .watch button.picked {
+  color: var(--on);
+  background: var(--accent);
+  box-shadow: none;
+}
+
+.game .watch button.picked small {
+  color: var(--on);
+}
+
+.game button.primary,
+.game.era-now button.primary {
+  color: var(--on);
+  background: var(--accent);
+  border-color: var(--accent);
+  border-radius: 0;
+  font-weight: 700;
+}
+
+.game button:not(.primary) {
+  border-radius: 0;
+}
+
+.game .plot {
+  background: #0d171a;
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+
+.game.era-post .plot {
+  background: #131a10;
+}
+
+.game.era-us .plot {
+  background: #10110f;
+}
+
+.game .plot polyline {
+  stroke-width: 2.5;
+}
+
+.game .plot circle {
+  stroke: var(--paper);
+}
+
+.game .plot-tip,
+.game .indicators button {
+  color: var(--ink);
+  background: var(--pale);
+}
+
+.game .summary-grid .panel {
+  border-top: 3px solid var(--accent);
+}
+
+.game .math-line {
+  background: var(--pale);
+  color: var(--ink);
+  border-left-color: var(--accent);
+}
+
+.game .h-modal {
+  --paper: #111210;
+  --panel: #20231f;
+  --ink: #f0f0eb;
+  --muted: #bec0b7;
+  --line: #52544c;
+  --pale: #2f322b;
+}
+
+.game.era-post .h-modal {
+  --paper: #171b14;
+  --panel: #252c20;
+  --ink: #e7efd4;
+  --muted: #c5cbb6;
+  --line: #59654b;
+  --pale: #303b26;
+}
+
+.game.era-now .h-modal {
+  --paper: #07121b;
+  --panel: #10222d;
+  --ink: #e9f4f5;
+  --muted: #b2c6ce;
+  --line: #375460;
+  --pale: #1a3540;
+}
+
+@media (max-width: 740px) {
+  .game .desk-title h1 {
+    font-size: clamp(32px, 8vw, 50px);
+  }
+}
+
+@media print {
+  .game.era-us,
+  .game.era-post,
+  .game.era-now {
+    --paper: #fff;
+    --panel: #fff;
+    --ink: #111;
+    --muted: #333;
+    --accent: #333;
+    --line: #888;
+    --pale: #eee;
+    color: #111;
+    background: #fff;
+  }
+}
+
